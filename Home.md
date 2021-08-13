@@ -27,7 +27,18 @@
 
 5. WEB 서버, DB 서버
 
-[해당 문서](https://github.com/hamonikr/hamonize/wiki/%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%EA%B3%BC-%EB%B9%8C%EB%93%9C-%EB%B0%8F-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95)에서 각 서버 구축 방법과 하모나이즈 센터, 하모나이즈 에이전트, 하모나이즈 어드민의 빌드 및 설치 방법을 확인하실 수 있습니다.
+[해당 문서](https://github.com/hamonikr/hamonize/wiki/%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%EA%B3%BC-%EB%B9%8C%EB%93%9C-%EB%B0%8F-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95)에서 각 서버 구축 방법을 확인하실 수 있습니다.
+
+서버 구축이 완료 되었다면, 관리자 PC와 관리대상 PC에서 다음 절차를 수행합니다.
+
+#### 관리자 PC
+1. VPN 연결
+
+2. hamonize-admin 설치
+#### 관리대상 PC
+1. hamonize-connector 설치
+
+2. hamonize-user 설치
 #
 
 ### 기여 방법
