@@ -61,7 +61,7 @@
 
 **사용 매뉴얼**
 
-하모나이즈 어드민의 사용 매뉴얼을 [해당 링크](http://team.hamonikr.org:18090/pages/viewpage.action?pageId=2458819)에서 확인하실 수 있습니다.
+하모나이즈 어드민의 사용 매뉴얼을 [해당 링크](http://team.hamonikr.org:18090/pages/viewpage.action?pageId=2459012)에서 확인하실 수 있습니다.
 
 <br>
 
