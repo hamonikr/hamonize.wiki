@@ -21,6 +21,12 @@
  - docker로 디렉토리 서버 구축 : openldap
  - docker로 pc의 logging 서버 구축 : telegraf + influxdb + grafana를 사용하여 **윈도우** 및 **리눅스** 디바이스들에서 시계열 데이터를 수집하여 출력 (예정) 
 
+**사용 매뉴얼**
+
+[http://ts.hamonikr.org/](http://ts.hamonikr.org/)는 하모나이즈 센터의 데모입니다.
+
+자세한 사용 매뉴얼을 [해당 링크](http://pms.invesume.com:8090/pages/viewpage.action?pageId=73339504)에서 확인하세요.
+
 <br>
 
 ### 하모나이즈 에이전트
@@ -52,6 +58,10 @@
 - 각종 mingw 패키지를 통한 윈도우 크로스 컴파일 방식 사용
 - Qt5를 사용한 데이스크톱 애플리케이션
 - OpenLDAP과의 연동으로 조직 정보 활용
+
+**사용 매뉴얼**
+
+하모나이즈 어드민의 사용 매뉴얼을 [해당 링크](http://team.hamonikr.org:18090/pages/viewpage.action?pageId=2458819)에서 확인하실 수 있습니다.
 
 <br>
 
