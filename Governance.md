@@ -74,7 +74,9 @@ Wiki를 통해 참여자들의 하모나이즈 프로젝트를 쉽게 이해하�
 하모나이즈 프로젝트 Wiki : https://github.com/hamonikr/hamonize/wiki
 
 ## 데모 
-데모 영상을 통해서 하모나이즈 프로젝트의 결과물과 활용 방안을 확인할 수 있습니다.
+데모를 통해서 하모나이즈 프로젝트의 결과물과 활용 방안을 확인할 수 있습니다.
+
+데모 사이트 : http://ts.hamonikr.org/
 
 데모 영상 : https://www.youtube.com/hamonikrOS
 
