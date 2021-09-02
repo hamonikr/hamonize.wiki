@@ -78,7 +78,7 @@ Wiki를 통해 참여자들의 하모나이즈 프로젝트를 쉽게 이해하�
 
 데모 사이트 : http://ts.hamonikr.org/
 
-데모 영상 : https://www.youtube.com/hamonikrOS (준비중)
+데모 영상 : https://youtu.be/RQ80ABPcMyg
 
 # 기여과정
 이 프로젝트에 기여를 하고 싶은 경우에는 아래의 문서를 따라서 진행하실 수 있습니다.
