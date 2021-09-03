@@ -5,8 +5,8 @@
 하모나이즈 프로젝트는 개방적이고 사용자 친화적인 운영을 위해 다양한 채널을 통한 의사소통과 정보를 제공하고 있습니다.
 
 
-하모나이즈 프로젝트 공식 웹사이트(준비중)
-* https://jullee96.github.io
+하모나이즈 프로젝트 공식 웹사이트
+* https://hamonize.github.io
 
 소스코드 저장소
 * https://github.com/hamonikr/hamonize
