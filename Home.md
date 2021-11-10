@@ -25,7 +25,7 @@
 
 [http://ts.hamonikr.org/](http://ts.hamonikr.org/)는 하모나이즈 센터의 데모입니다.
 
-자세한 사용 매뉴얼을 [해당 링크](http://pms.invesume.com:8090/pages/viewpage.action?pageId=73339504)에서 확인하세요.
+자세한 사용 매뉴얼을 [해당 링크](https://github.com/hamonikr/hamonize/wiki/%EC%82%AC%EC%9A%A9-%EB%A7%A4%EB%89%B4%EC%96%BC#%ED%95%98%EB%AA%A8%EB%82%98%EC%9D%B4%EC%A6%88-%EC%84%BC%ED%84%B0-%EC%82%AC%EC%9A%A9%EB%B2%95)에서 확인하세요.
 
 <br>
 
@@ -61,7 +61,7 @@
 
 **사용 매뉴얼**
 
-하모나이즈 어드민의 사용 매뉴얼을 [해당 링크](http://team.hamonikr.org:18090/pages/viewpage.action?pageId=2459012)에서 확인하실 수 있습니다.
+하모나이즈 어드민의 사용 매뉴얼을 [해당 링크](https://github.com/hamonikr/hamonize/wiki/%EC%82%AC%EC%9A%A9-%EB%A7%A4%EB%89%B4%EC%96%BC#%ED%95%98%EB%AA%A8%EB%82%98%EC%9D%B4%EC%A6%88-%EC%96%B4%EB%93%9C%EB%AF%BC-%EC%82%AC%EC%9A%A9%EB%B2%95)에서 확인하실 수 있습니다.
 
 <br>
 
