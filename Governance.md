@@ -66,7 +66,7 @@ Members
 # 지원
 프로젝트 사용 중 발생하는 이슈는 아래의 채널을 이용해서 커뮤니케이션 가능합니다.
 * 깃헙 이슈 : https://github.com/hamonikr/hamonize/issues
-* 슬랙 채널 : https://hamonikr.slack.com
+* 슬랙 채널 : https://hamonize.slack.com
 
 ## Wiki
 Wiki를 통해 참여자들의 하모나이즈 프로젝트를 쉽게 이해하고 활용할 수 있도록 합니다. 
